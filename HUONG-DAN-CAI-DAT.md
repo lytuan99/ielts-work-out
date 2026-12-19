@@ -16,7 +16,7 @@ node -v
 Thay `<URL-repo>` bằng địa chỉ trong nút Code trên trang GitHub của repo:
 
 ```bash
-git clone <URL-repo> IeltsWorkOut
+git clone git@github.com:lytuan99/ielts-work-out.git IeltsWorkOut
 cd IeltsWorkOut
 ```
 
