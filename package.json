@@ -1,0 +1,13 @@
+{
+  "name": "ielts-workout",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Personal IELTS Listening practice, organised by test section.",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "audio": "node scripts/download-audio.js",
+    "pack": "node --disable-warning=ExperimentalWarning scripts/pack.js",
+    "translate": "node --disable-warning=ExperimentalWarning scripts/translate-explanations.js"
+  }
+}

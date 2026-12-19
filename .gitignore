@@ -1,0 +1,12 @@
+# Secrets and per-computer settings (config.json is created again on first start)
+.env
+.env.*
+config.json
+
+# Practice history and audio stay on each computer; only the lessons in data/source are shared
+data/*
+!data/source/
+
+node_modules/
+dist/
+.DS_Store
